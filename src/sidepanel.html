@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <title> WhatsApp in Side Panel </title>
+
+  <style type=text/css>
+    :root {
+      --scale: .9;
+    }
+
+    iframe {
+      position: fixed;
+      height: calc(100vh / var(--scale));
+      width : calc(100vw / var(--scale));
+      left  : calc(100%  * (1 - 1/var(--scale)) / 2);
+      top   : calc(100%  * (1 - 1/var(--scale)) / 2);
+      transform: scale( var(--scale) );
+      border: none;
+      transition: filter .3s;
+      filter: brightness(1) blur(8px);
+    }
+
+    iframe:hover {
+      filter: brightness(.96) blur(0px);
+    }
+
+  </style>
+
+<body>
+  <iframe src="https://web.whatsapp.com/" allow="clipboard-read; clipboard-write; camera; microphone"> </iframe>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+{
+  "manifest_name": {
+    "message": "Chrome-WhatsApp"
+  },
+  "manifest_description": {
+    "message": "Show WhatsApp in Side-panel."
+  },
+  "manifest_title": {
+    "message": "WhatsApp in Side-panel window"
+  }
+}

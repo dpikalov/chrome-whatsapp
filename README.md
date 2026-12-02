@@ -5,7 +5,7 @@ Open **web.whatsapp.com** in Chrome's side panel instead of a normal tab.
 The side panel keeps WhatsApp separate from your regular tabs. The extension has no analytics, no server of its own, and no access to your chats.
 
 ## Screenshot
-[<img src="artworks/screenshot.png" width="50%">]
+<img src="artworks/screenshot.png" width="50%">
 
 ## Install
 

@@ -6,8 +6,7 @@ Open **web.whatsapp.com** in Chrome's side panel instead of a normal tab.
 
 All installed Chrome extensions can read the contents of your normal tabs. This extension keeps WhatsApp in its own side-panel page, separate from your regular browsing.
 
-
-![WhatsApp in Chrome's side panel](artworks/screenshot.png)
+<img src="artworks/screenshot.png" width="50%">
 
 ## How to install it in Chrome
 
